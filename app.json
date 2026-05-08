@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "scheme": "acme",
+    "plugins": [
+      "expo-router"
+    ],
+    "name": "Vizsga_projekt",
+    "slug": "Vizsga_projekt"
+  }
+}
